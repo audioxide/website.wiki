@@ -1,0 +1,1 @@
+The only analytics tools we use are Google Search Console and GoatCounter, making the site nice and cookie-free.
